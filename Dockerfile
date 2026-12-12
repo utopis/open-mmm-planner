@@ -18,7 +18,6 @@ COPY app ./app
 COPY pipelines ./pipelines
 COPY sql ./sql
 COPY scripts ./scripts
-COPY evidence ./evidence
 COPY --from=web-builder /build/web/dist ./web/dist
 
 RUN uv venv /app/.venv \

@@ -6,7 +6,7 @@ cd "$ROOT_DIR"
 
 echo "🚀 Starting Open MMM Planner..."
 
-if [ ! -f .env ]; then
+if [ ! -f .env ] && [ -f .env.example ]; then
   echo "⚙️  First-time setup detected — copying .env.example to .env..."
   cp .env.example .env
 fi

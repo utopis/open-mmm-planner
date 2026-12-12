@@ -13,18 +13,16 @@ web/node_modules/
 web/dist/
 node_modules/
 npm-debug.log*
-*.tsbuildinfo
 
 # Local data & generated binaries
 data/*.db
 data/*.db-shm
 data/*.db-wal
-data/*.duckdb
-data/*.duckdb.wal
+data/*.duckdb*
 data/media/
 data/uploads/
-*.sqlite
-*.sqlite3
+*.db
+*.sqlite*
 
 # Secrets & environment
 .env

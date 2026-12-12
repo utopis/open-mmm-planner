@@ -19,6 +19,8 @@ Stop paying for expensive MMM retainers or add-ons just to answer *"where should
 
 ## Option 1 · 1-Prompt Setup (Claude Code / Antigravity / Cursor) — Fastest
 
+This repo includes built-in **[`SKILL.md`](./SKILL.md)** and **[`CLAUDE.md`](./CLAUDE.md)** files so AI coding agents can boot the server, upload weekly CSV data, calibrate lift tests, and run budget optimization scenarios directly against the local REST API.
+
 Paste this single sentence into Claude Code, Antigravity, or Cursor:
 
 > *"Clone `https://github.com/utopis/open-mmm-planner`, run `./start.sh`, and give me the local URL so I can open Open MMM Planner and inspect the response curves and budget optimizer."*
@@ -129,6 +131,20 @@ Knowing where to allocate your next ad dollar should be free. **Building and sca
 👉 **[Check out the AI Commerce Community →](https://ai-commerce-community.up.railway.app)**
 
 ---
+
+---
+
+## Unlock All 13+ Free E-Commerce Repos & Private AI Agent Skills
+
+This tool is just **1 of 13+ open-source e-commerce SaaS replacements** built by the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** — covering Creative Analytics, 1st-Party Attribution, Store & Meta Ad Spy, GEO/SEO AI Search, AI Ad Ripper, Creator CRM, Landing Page Builder, MMM Budget Planner, Server-Side Tracking, AI Helpdesk, LTV Cohorts, AI Shopping Agent, and SMS Commerce.
+
+Inside the **[AI Commerce Community](https://ai-commerce-community.up.railway.app)** you get:
+- **Every free & member-only e-commerce repo** in one place (with `SKILL.md` agent setups for Claude Code, Antigravity & Cursor)
+- **Private agentic ad-creation, AI B-roll, and one-shot creative workflows**
+- **50%+ off frontier AI models** and 40+ 8- and 9-figure operators sharing what is working right now
+
+👉 **[Join the AI Commerce Community for all our other repos →](https://ai-commerce-community.up.railway.app)**
+
 
 ## License & Attribution
 

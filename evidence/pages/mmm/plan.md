@@ -21,7 +21,7 @@ ORDER BY created_at DESC;
 ## Latest Saved Plan: Q1 Growth Push (+20% Profit-Optimized)
 
 - **Budget (4 weeks):** $769,600 (profit objective)
-- **Expected Incremental Revenue (P10 / P50 / P90):** $1,563,338 / **$1,699,530** / $1,823,041
+- **Expected Incremental Revenue (P10 / P50 / P90):** $1,563,338 / **$1,699,529** / $1,823,040
 - **Reallocation Lift vs Current Mix:** $-64,403 (-3.6%)
 
 | Channel | Current Spend | Recommended Spend | Shift | Expected Rev (P50) | Post-Opt mROI |

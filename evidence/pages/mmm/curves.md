@@ -16,7 +16,7 @@ SELECT
     saturation_pct,
     adstock_decay
 FROM mmm.channel_results
-WHERE run_id = 'run_94d1a0e44c'
+WHERE run_id = 'run_58971e55bf'
 ORDER BY mroi_current DESC;
 ```
 
