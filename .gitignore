@@ -13,6 +13,7 @@ web/node_modules/
 web/dist/
 node_modules/
 npm-debug.log*
+*.tsbuildinfo
 
 # Local data & generated binaries
 data/*.db
