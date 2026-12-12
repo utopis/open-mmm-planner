@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+web/node_modules/
+web/dist/
+node_modules/
+npm-debug.log*
+
+# Local data & generated binaries
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.duckdb
+data/*.duckdb.wal
+data/media/
+data/uploads/
+*.sqlite
+*.sqlite3
+
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Run logs
+*.log
+*.pid

@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #09090b;
+  --bg-surface: #111114;
+  --bg-elevated: #18181d;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --text-primary: #f4f4f6;
+  --text-muted: #9496a1;
+  --chart-grid: rgba(255, 255, 255, 0.07);
+  --chart-axis: #8b8e9b;
+  --chart-actual: #e4e4e7;
+  --chart-errorbar: #e4e4e7;
+  --tooltip-bg: #141418;
+  --tooltip-border: rgba(255, 255, 255, 0.14);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+html.light {
+  --bg-canvas: #f5f6f8;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f3f7;
+  --border-subtle: rgba(15, 23, 42, 0.11);
+  --text-primary: #0f172a;
+  --text-muted: #526075;
+  --chart-grid: rgba(15, 23, 42, 0.08);
+  --chart-axis: #526075;
+  --chart-actual: #0f172a;
+  --chart-errorbar: #334155;
+  --tooltip-bg: #ffffff;
+  --tooltip-border: rgba(15, 23, 42, 0.14);
+  --card-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  box-shadow: var(--card-shadow);
+}
+
+.input-field {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 150ms ease;
+}
+
+.input-field:focus {
+  border-color: #6366f1;
+}
+
+.btn-primary {
+  background-color: #6366f1;
+  color: #ffffff;
+  font-weight: 500;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  transition: background-color 150ms ease, opacity 150ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #4f46e5;
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-weight: 500;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+  transition: border-color 150ms ease;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  border-color: rgba(99, 102, 241, 0.6);
+}
+
+/* Range sliders */
+input[type='range'] {
+  accent-color: #6366f1;
+}

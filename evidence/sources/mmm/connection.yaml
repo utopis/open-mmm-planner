@@ -1,0 +1,4 @@
+name: mmm
+type: sqlite
+options:
+  filename: ../../../data/mmm.db

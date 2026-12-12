@@ -1,0 +1,28 @@
+# Open MMM Planner — Docker Compose (optional alternative to native ./start.sh)
+#
+# Run via:
+#   USE_DOCKER=1 ./start.sh
+# or directly:
+#   docker compose up -d --build
+
+services:
+  web:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PORT: ${PORT:-8108}
+      HOST: 0.0.0.0
+    ports:
+      - "${PORT:-8108}:${PORT:-8108}"
+    volumes:
+      - ./data:/app/data
+      - ./evidence:/app/evidence
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os, urllib.request; urllib.request.urlopen(f'http://127.0.0.1:{os.getenv(\"PORT\", \"8108\")}/api/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+    restart: unless-stopped
